@@ -129,3 +129,4 @@
 - 29.11 אוטומציית סניורים: המונחים באנגלית בטקסטים (LIVE SESSION for Senior Engineers, Dec-13 | 20:30), כפתור הלינק "LIVE SESSION".
 - 29.11 כפתור הלינק: "LIVE SESSION for Seniors" (או "Seniors LIVE SESSION" אם חורג מ-20 תווים).
 - 29.11 תיאור הריל: ההנעה למילה באנגלית "SENIORS" בהודעה פרטית.
+- 29.11 אוטומציית סניורים: מילות טריגר סניורים, סניור, SENIORS, SENIOR, Seniors, Senior, seniors, senior. בסוף הריל ספיר מוסיפה בעצמה "הגיבו SENIORS להרשמה".
