@@ -251,3 +251,6 @@
 
 ## 2026-12-09 — ריל "תהרגו את הרשמיות" v7
 - Removed the double "בעיקר. בעיקר" in Yonatan's audio. File: ריל תהרגו את הרשמיות - v7.mp4 (v1–v6 in "גרסה קודמת").
+
+## 2026-12-09 — ריל "תהרגו את הרשמיות" v8
+- Fixed "לצידו" (sounded like "נגדו" from a cut inside the word) and the clipped start of "אנחנו". Full re-transcription matches Yonatan's words. File: ריל תהרגו את הרשמיות - v8.mp4.
