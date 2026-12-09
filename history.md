@@ -248,3 +248,6 @@
 
 ## 2026-12-09 — ריל "תהרגו את הרשמיות" v6
 - Restored missing captions ("בעיקר גורמת" + words at cut edges). File: ריל תהרגו את הרשמיות - v6.mp4 (v1–v5 in "גרסה קודמת").
+
+## 2026-12-09 — ריל "תהרגו את הרשמיות" v7
+- Removed the double "בעיקר. בעיקר" in Yonatan's audio. File: ריל תהרגו את הרשמיות - v7.mp4 (v1–v6 in "גרסה קודמת").
