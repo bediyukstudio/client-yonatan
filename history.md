@@ -242,3 +242,6 @@
 ## 2026-12-09 — ריל "תהרגו את הרשמיות" v4
 - Fixed Sapir's note: "היא בעיקר" was heard twice. Kept only Yonatan's second take ("היא מרחיקה, בעיקר גורמת למנהל להרגיש…"). Verified by re-transcription.
 - File: ריל - תהרגו את הרשמיות - 9.12/ריל תהרגו את הרשמיות - v4.mp4 (v1–v3 in "גרסה קודמת"). 40 s, end banner "פרטים בתגובה הראשונה".
+
+## 2026-12-09 — ריל "תהרגו את הרשמיות" v5
+- Title and captions fixed to "תהרגו" (was "הרגו"). File: ריל תהרגו את הרשמיות - v5.mp4 (v1–v4 in "גרסה קודמת").
