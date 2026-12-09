@@ -257,3 +257,6 @@
 
 ## 2026-12-09 — ריל "תהרגו את הרשמיות" v9
 - Caption "שיכל" as Yonatan says it; removed the frozen blurry frame at the end, straight cut to the LIVE SESSION card. File: ריל תהרגו את הרשמיות - v9.mp4 (39 s).
+
+## 2026-12-09 — ריל "תהרגו את הרשמיות" v10
+- "לצידו" now plays smooth (zoom change moved to the pause after it). File: ריל תהרגו את הרשמיות - v10.mp4.
