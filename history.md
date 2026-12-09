@@ -245,3 +245,6 @@
 
 ## 2026-12-09 — ריל "תהרגו את הרשמיות" v5
 - Title and captions fixed to "תהרגו" (was "הרגו"). File: ריל תהרגו את הרשמיות - v5.mp4 (v1–v4 in "גרסה קודמת").
+
+## 2026-12-09 — ריל "תהרגו את הרשמיות" v6
+- Restored missing captions ("בעיקר גורמת" + words at cut edges). File: ריל תהרגו את הרשמיות - v6.mp4 (v1–v5 in "גרסה קודמת").
