@@ -254,3 +254,6 @@
 
 ## 2026-12-09 — ריל "תהרגו את הרשמיות" v8
 - Fixed "לצידו" (sounded like "נגדו" from a cut inside the word) and the clipped start of "אנחנו". Full re-transcription matches Yonatan's words. File: ריל תהרגו את הרשמיות - v8.mp4.
+
+## 2026-12-09 — ריל "תהרגו את הרשמיות" v9
+- Caption "שיכל" as Yonatan says it; removed the frozen blurry frame at the end, straight cut to the LIVE SESSION card. File: ריל תהרגו את הרשמיות - v9.mp4 (39 s).
