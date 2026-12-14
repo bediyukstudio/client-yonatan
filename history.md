@@ -269,3 +269,6 @@
 - Edited the airport Self Review talk into a ~61 s reel: hook title, Yonatan at the airport, lounge B-roll, ACHIEVEMENTS LOG end card with the CTA "כתבו ״לוג״ בתגובות".
 - File: יונתן מהנדס/ריל - לוג הישגים - 15.12/ריל לוג הישגים - v1.mp4. Planned for Tue 15.12.
 - Need to confirm the "לוג" keyword automation is still active.
+
+## 14.12.2026 — Achievements Log reel v2
+- Sapir: still "אה" and air, needs more pace. Removed the hesitations and air in 11 places, 57 s (was 61). File: ריל לוג הישגים - v2.mp4 (v1 in "גרסה קודמת").
