@@ -264,3 +264,8 @@
 ## 2026-12-10 — 2 סטוריז לסשן (סגירת הרשמה)
 - תיקייה "סטורי סשן - 10.12". 1 תמונת הרצאה, לוגו NVIDIA טושטש ומכוסה במשפט "ראשון בערב אני פוגש מהנדסים / עם 5 עד 10 שנות ניסיון / שעושים עבודה מצוינת / ובכל זאת רואים אחרים עוקפים אותם". 2 תמונה מהבית, "מה נעשה בסשן ביום ראשון ב-20:30" + 5 סעיפים עם ✅ (מהרשימה של 3.12) + "ההרשמה נסגרת בשבת", מקום לסטיקר לינק ל-/seniors.
 - טקסט בסגנון סטורי טבעי (תיבות לבנות/שחורות כמו באינסטגרם), לא עיצוב.
+
+## 14.12.2026 — Achievements Log reel (airport), v1
+- Edited the airport Self Review talk into a ~61 s reel: hook title, Yonatan at the airport, lounge B-roll, ACHIEVEMENTS LOG end card with the CTA "כתבו ״לוג״ בתגובות".
+- File: יונתן מהנדס/ריל - לוג הישגים - 15.12/ריל לוג הישגים - v1.mp4. Planned for Tue 15.12.
+- Need to confirm the "לוג" keyword automation is still active.
