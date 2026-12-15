@@ -272,3 +272,7 @@
 
 ## 14.12.2026 — Achievements Log reel v2
 - Sapir: still "אה" and air, needs more pace. Removed the hesitations and air in 11 places, 57 s (was 61). File: ריל לוג הישגים - v2.mp4 (v1 in "גרסה קודמת").
+
+## 15.12.2026 — Script for the "לעשות תואר שני?" reel (replaces the airport reel)
+- Yonatan postponed the airport/log reel to the end of next week. The 15.12 slot moves to the spare reel "לעשות תואר שני?".
+- The 27.11 script was updated: plural, 3 hook options, points marked for his own answer (we don't invent his opinion or path), soft ending "ההקלטה בלינק בביו" with no comment word.
