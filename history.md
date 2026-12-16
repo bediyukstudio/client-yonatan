@@ -282,3 +282,4 @@
 - Cover: Hanoi window with coffee (not used in an earlier carousel). Slide 4: airport lounge, NVIDIA logo on the shirt blurred. Last slide: "שמרו את הפוסט", no comment word (per the plan).
 - Explanation lines on slides 2–4 are Sapir's paraphrase of the deck → Yonatan needs to approve or rewrite in his own words. Same for "4 הדברים שאני בודק" in the caption.
 - Folder: קרוסלה 4 - קורות חיים מהצד של המגייס - 17.12 (01–06.png, כיתוב.txt). Source: clients/yonatan/tools/c4_build.py.
+- 16.12 Cover replaced by Sapir's request: the photo of Yonatan lecturing in front of engineers, NVIDIA logo on the shirt covered. The Hanoi cover is in "גרסה קודמת".
