@@ -276,3 +276,9 @@
 ## 15.12.2026 — Script for the "לעשות תואר שני?" reel (replaces the airport reel)
 - Yonatan postponed the airport/log reel to the end of next week. The 15.12 slot moves to the spare reel "לעשות תואר שני?".
 - The 27.11 script was updated: plural, 3 hook options, points marked for his own answer (we don't invent his opinion or path), soft ending "ההקלטה בלינק בביו" with no comment word.
+
+## 16.12.2026 — Carousel 4 "קורות החיים מהצד של המגייס" (for Thu 17.12)
+- 6 slides in the carousel 2 look (#282828, lime, small side arrow). The content comes from Yonatan's own session deck (Live Session.pptx, slides 19–21): Every role has its own CV, Achievements not a task backlog, Buzzwords, Positioning in one sentence (his English example, word for word).
+- Cover: Hanoi window with coffee (not used in an earlier carousel). Slide 4: airport lounge, NVIDIA logo on the shirt blurred. Last slide: "שמרו את הפוסט", no comment word (per the plan).
+- Explanation lines on slides 2–4 are Sapir's paraphrase of the deck → Yonatan needs to approve or rewrite in his own words. Same for "4 הדברים שאני בודק" in the caption.
+- Folder: קרוסלה 4 - קורות חיים מהצד של המגייס - 17.12 (01–06.png, כיתוב.txt). Source: clients/yonatan/tools/c4_build.py.
