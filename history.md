@@ -284,3 +284,5 @@
 - Folder: קרוסלה 4 - קורות חיים מהצד של המגייס - 17.12 (01–06.png, כיתוב.txt). Source: clients/yonatan/tools/c4_build.py.
 - 16.12 Cover replaced by Sapir's request: the photo of Yonatan lecturing in front of engineers, NVIDIA logo on the shirt covered. The Hanoi cover is in "גרסה קודמת".
 - 16.12 Slide 2: "מסמך קו״ח אחד ... מתאימים אותו" instead of "קורות חיים אחד" (Sapir).
+- 16.12 Carousel 4 v2, 8 slides (Sapir: not enough value). Added: a 3-step method for tailoring the CV, a before/after example of a task vs an achievement ("ב-X%" left as X), slide "ומה זה שינה?" (time, money, quality or customer), a DFM / Tolerance Analysis example for buzzwords, an explanation of the positioning sentence, a new slide on the 5 ways a CV reaches a recruiter (from his deck, slide 23). v1 in "גרסה קודמת/גרסה 1 - 6 שקפים". Source tools/c4v2_build.py.
+- Yonatan must approve: the 3 tailoring steps, the "ומה זה שינה" question, the examples (mine, not his), and the 5-ways list (order and wording from his deck).
