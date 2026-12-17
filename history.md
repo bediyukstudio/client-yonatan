@@ -286,3 +286,9 @@
 - 16.12 Slide 2: "מסמך קו״ח אחד ... מתאימים אותו" instead of "קורות חיים אחד" (Sapir).
 - 16.12 Carousel 4 v2, 8 slides (Sapir: not enough value). Added: a 3-step method for tailoring the CV, a before/after example of a task vs an achievement ("ב-X%" left as X), slide "ומה זה שינה?" (time, money, quality or customer), a DFM / Tolerance Analysis example for buzzwords, an explanation of the positioning sentence, a new slide on the 5 ways a CV reaches a recruiter (from his deck, slide 23). v1 in "גרסה קודמת/גרסה 1 - 6 שקפים". Source tools/c4v2_build.py.
 - Yonatan must approve: the 3 tailoring steps, the "ומה זה שינה" question, the examples (mine, not his), and the 5-ways list (order and wording from his deck).
+
+## 2026-12-17 קרוסלה 4 "קורות החיים מהצד של המגייס" v3
+- יונתן אישר את הקאבר וביקש לתקן את כל התוכן. ספיר ביקשה ממנו 5 נקודות שהוא מסתכל עליהן כמגייס, והקרוסלה נבנתה מחדש רק לפי הטקסט שלו.
+- 8 שקפים: קאבר (אותו קאבר) / 10 עד 15 שניות / 1 המיתוג שלכם / 2 ההישגים שלכם ולא היסטוריית משימות / 3 השפה המשותפת Buzzwords (תמונת הלאונג׳) / 4 החוזקות בראש המסמך, מוסד לימודי חלש לתחתית / 5 רק ניסיון רלוונטי, 5 שנים, דף קצר / שמרו את הפוסט.
+- כל הדוגמאות שהמצאנו ב-v2 (מארז X%, DFM, משפט מיצוב, 5 ערוצי הגיוס) ירדו. כיתוב ואלט טקסט עודכנו. v2 עבר ל"גרסה קודמת/גרסה 2 - 8 שקפים".
+- קבצים: 01–08.png, כיתוב.txt. כלי: clients/yonatan/tools/c4v3_build.py.
